@@ -49,6 +49,9 @@ These are custom skills authored by kongmy.dev to standardize workflows across o
 | `low-carbon-web-generator` | kongmy.dev | This repo (`.agents/skills/`) | Green web development |
 | `typescript-bun-standard` | kongmy.dev | This repo (`.agents/skills/`) | Coding standard for TypeScript/Bun projects |
 | `swift-macos-standard` | kongmy.dev | This repo (`.agents/skills/`) | Native macOS Swift coding, concurrency, lifecycle and verification |
+| `playwright-validation` | kongmy.dev | This repo (`.agents/skills/`) | Headless-browser UI validation — drive the running app, screenshot, verify write round-trips |
+| `kmp-development` | kongmy.dev | This repo (`.agents/skills/`) | Kotlin Multiplatform / Compose Multiplatform development |
+| `compose-ui-drawing` | kongmy.dev | This repo (`.agents/skills/`) | Compose Canvas UI edit→render→diff loop (Skiko snapshots) |
 
 ### Third-Party & Vendor Skills
 
@@ -64,3 +67,16 @@ These skills are provided by external vendors and frameworks, and are typically 
 | `frontend-design` | Anthropic | Production-grade UI design guidance |
 | `web-design-guidelines` | Vercel | Web Interface Guidelines review |
 | `skill-creator` | Anthropic | Used for drafting/improving new skills |
+
+#### Frequently used (Laravel Boost)
+
+Bundled with [Laravel Boost](https://github.com/laravel/boost); kept per-project (not hosted here) so they track the Boost/SDK update cycle.
+
+| Skill | Vendor | Notes |
+|---|---|---|
+| `laravel-best-practices` | Laravel Boost | Laravel framework conventions |
+| `inertia-react-development` | Laravel Boost | Inertia.js v3 + React pages/forms/navigation |
+| `fortify-development` | Laravel Boost | Laravel Fortify authentication |
+| `pest-testing` | Laravel Boost | Pest test suite conventions |
+| `tailwindcss-development` | Laravel Boost | Tailwind CSS v4 development |
+| `wayfinder-development` | Laravel Boost | Laravel Wayfinder typed routes |
